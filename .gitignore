@@ -1,0 +1,23 @@
+# Ignore files
+
+# protected files
+*.env
+*.asc
+
+# Logs & backups
+backups/
+logs/
+
+# Build output
+dist/
+build/
+
+# Dependencies
+node_modules/
+
+# IDE specific
+*~[0-9ion]
+.vscode/
+.idea/
+*.swp
+*.swo
