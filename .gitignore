@@ -1,4 +1,5 @@
 # Ignore files
+.trash*/
 
 # protected files
 *.env
