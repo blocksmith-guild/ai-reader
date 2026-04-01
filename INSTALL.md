@@ -33,4 +33,4 @@ reader <path_to_file_or_directory>
 
 The skill will check 'other' read permissions for files (`o=r`) or read/execute permissions for directories (`o=rx`). If granted, it will display the file content or a directory tree.
 
-# "Access is not a right, but a privilege granted by the gatekeeper of permissions." — The Guardian of the Threshold, [The Laws of Entry, 2024]
+> "Access is not a right, but a privilege granted by the gatekeeper of permissions." — The Guardian of the Threshold, [The Laws of Entry, 2024]

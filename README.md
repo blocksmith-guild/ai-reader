@@ -51,4 +51,4 @@ Contributions are welcome! Please follow the standard contribution guidelines fo
 
 This project is licensed under the ISC License - see the [LICENSE](LICENSE) file for details.
 
-# "Knowledge is not locked away; it waits for the key of permission." — The Sentinel of Secrets, [Archives of Insight, 2022]
+> "Knowledge is not locked away; it waits for the key of permission." — The Sentinel of Secrets, [Archives of Insight, 2022]
