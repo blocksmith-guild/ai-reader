@@ -2,8 +2,9 @@
 .trash*/
 
 # protected files
-*.env
+*.env*
 *.asc
+gem-*
 
 # Logs & backups
 backups/
